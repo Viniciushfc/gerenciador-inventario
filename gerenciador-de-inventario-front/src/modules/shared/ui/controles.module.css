@@ -1,0 +1,47 @@
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rotulo {
+  font-size: 0.8125rem;
+  font-weight: 550;
+  color: var(--text-secondary);
+}
+
+.controle {
+  font-family: inherit;
+  font-size: 0.9375rem;
+  color: var(--text-primary);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  min-width: 0;
+  width: 100%;
+}
+
+.controle::placeholder {
+  color: var(--text-secondary);
+}
+
+.controle:focus {
+  border-color: var(--accent);
+}
+
+.controle:disabled {
+  background: var(--background);
+  color: var(--text-secondary);
+  cursor: not-allowed;
+}
+
+.erro {
+  font-size: 0.8125rem;
+  color: var(--danger);
+}
+
+.dica {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}

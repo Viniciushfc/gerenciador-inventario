@@ -1,0 +1,54 @@
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.filtros > * {
+  width: auto;
+  min-width: 160px;
+  flex: 0 1 auto;
+}
+
+.busca {
+  flex: 1 1 220px;
+}
+
+.acoesDaLinha {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  align-items: center;
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
+
+.quantidade {
+  font-variant-numeric: tabular-nums;
+}
+
+.unidade {
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  margin-left: 4px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 480px;
+}
+
+.acoesDoFormulario {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.saldoInformativo {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}

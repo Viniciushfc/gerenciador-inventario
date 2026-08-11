@@ -1,0 +1,17 @@
+.paginacao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.posicao {
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+}
+
+.botoes {
+  display: flex;
+  gap: 8px;
+}

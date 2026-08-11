@@ -1,0 +1,88 @@
+.shell {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+.barraLateral {
+  background: var(--sidebar);
+  color: var(--text-on-dark);
+  padding: 28px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.marca {
+  padding: 0 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.marcaNome {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text-on-dark);
+}
+
+.marcaDetalhe {
+  color: var(--text-on-dark-muted);
+  font-size: 0.8125rem;
+}
+
+.navegacao {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.link {
+  display: block;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  color: var(--text-on-dark-muted);
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.link:hover {
+  color: var(--text-on-dark);
+  background: color-mix(in srgb, var(--text-on-dark) 8%, transparent);
+}
+
+.linkAtivo {
+  color: var(--text-on-dark);
+  background: color-mix(in srgb, var(--text-on-dark) 12%, transparent);
+}
+
+.principal {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1100px;
+  width: 100%;
+}
+
+@media (max-width: 780px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+
+  .barraLateral {
+    padding: 16px;
+    gap: 16px;
+  }
+
+  .navegacao {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .principal {
+    padding: 24px 16px;
+  }
+}

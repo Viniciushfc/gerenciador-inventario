@@ -1,0 +1,20 @@
+.cabecalho {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.titulo {
+  font-size: 1.625rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.descricao {
+  color: var(--text-secondary);
+  margin-top: 6px;
+  line-height: 1.6;
+  max-width: 560px;
+}

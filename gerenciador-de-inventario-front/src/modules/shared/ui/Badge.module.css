@@ -1,0 +1,48 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+.comPonto::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.perigo {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.alerta {
+  background: var(--warning-soft);
+  color: color-mix(in srgb, var(--warning) 70%, var(--text-primary));
+}
+
+.informacao {
+  background: var(--info-soft);
+  color: var(--info);
+}
+
+.sucesso {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.ciano {
+  background: var(--accent-cyan-soft);
+  color: color-mix(in srgb, var(--accent-cyan) 80%, var(--text-primary));
+}
+
+.neutro {
+  background: var(--neutral-soft);
+  color: var(--text-secondary);
+}

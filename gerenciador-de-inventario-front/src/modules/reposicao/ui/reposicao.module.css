@@ -1,0 +1,99 @@
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.contagens {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.geradaEm {
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+}
+
+.grupos {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.listaDeItens {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 4px;
+  border-bottom: 1px solid var(--border);
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.caixa {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.itemInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.itemNome {
+  font-weight: 550;
+  font-size: 1.0625rem;
+}
+
+.itemDetalhe {
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+}
+
+.quantidade {
+  margin-left: auto;
+  text-align: right;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.quantidadeValor {
+  font-size: 1.25rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.unidade {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  margin-left: 4px;
+}
+
+.pego {
+  opacity: 0.45;
+}
+
+.pego .itemNome {
+  text-decoration: line-through;
+}

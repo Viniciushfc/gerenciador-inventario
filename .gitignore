@@ -1,0 +1,20 @@
+# Backup dos repositorios git aninhados (removidos ao unificar em monorepo)
+.git.bak/
+
+# Node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Java / Maven
+target/
+
+# Ambiente
+.env
+.env.local
+.env*.local
+
+# Editores / SO
+.DS_Store
+*.log
